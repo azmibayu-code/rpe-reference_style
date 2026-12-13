@@ -308,7 +308,7 @@
   <!-- ========== CITATION ========== -->
   <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" disambiguate-add-givenname="true" givenname-disambiguation-rule="by-cite" collapse="year" cite-group-delimiter=", ">
     <sort>
-      <key macro="author-sort" names-min="999" names-use-first="999"/>
+      <key macro="author-sort" names-min="3" names-use-first="1"/>
       <key variable="issued"/>
     </sort>
     <layout prefix="(" suffix=")" delimiter="; ">
